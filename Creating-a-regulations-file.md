@@ -1,7 +1,7 @@
 
-## Adding your school to MatCalc
+## Adding your school to superamus
 
-Adding your school to MatCalc does not involve writing any code. Instead, you write a file that describes the matura regulation of your school. The format of this file is described here, but I suggest looking at some existing regulation files to get an overview of how it works and come back here for more explanation on certain parts.
+Adding your school to superamus does not involve writing any code. Instead, you write a file that describes the Matura regulation of your school. The format of this file is described here, but I suggest looking at some existing regulation files to get an overview of how it works and come back here for more explanation on certain parts.
 
 ### Suggested workflow for adding a school
 
